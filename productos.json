@@ -1415,5 +1415,57 @@
     "textoMax": 120,
     "precioPersonalizacion": 0,
     "variantes": []
+  },
+  {
+    "id": "vasos-glitter-deluxe-500-ml-modelo-2027",
+    "nombre": "Vasos Glitter Deluxe 500 ML modelo 2027",
+    "categoria": "Vasos",
+    "descripcion": "Vasos Glitter Deluxe 500 ML modelo 2027 Los mas vendidos!!! le dan un toque especial y delicado a tu evento, miden 15 cm de alto por 9 cm de ancho libres de bpa acto para todo tipo de bebida.",
+    "precio": 2700,
+    "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-mxz8kd74.webp",
+    "destacado": true,
+    "agotado": false,
+    "stock": 100,
+    "personalizable": true,
+    "textoEtiqueta": "Caracteristicas del diseño",
+    "textoMax": 105,
+    "precioPersonalizacion": 0,
+    "variantes": [
+      {
+        "nombre": "Color",
+        "opciones": [
+          {
+            "valor": "Rosa",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-0-mxz8l4dy.webp",
+            "color": "#ffcfd8"
+          },
+          {
+            "valor": "Dorado",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-dorado-mxz8lfrr.webp",
+            "color": "#d19329"
+          },
+          {
+            "valor": "Negro",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-negro-mxz8lovw.webp",
+            "color": "#000000"
+          },
+          {
+            "valor": "Blanco",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-blanco-mxz8mg0r.webp",
+            "color": "#fcf7f8"
+          },
+          {
+            "valor": "Azul",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-azul-mxz8mpje.webp",
+            "color": "#0a27ff"
+          },
+          {
+            "valor": "Lila",
+            "imagen": "assets/products/vasos-glitter-deluxe-500-ml-modelo-2027-lila-mxz8my9r.webp",
+            "color": "#b358fd"
+          }
+        ]
+      }
+    ]
   }
 ]
